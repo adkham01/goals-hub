@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---- Build ----
-FROM public.ecr.aws/docker/library/golang:1.26-alpine AS build
+FROM public.ecr.aws/docker/library/golang:1.27-alpine AS build
 WORKDIR /src
 
 # Download the dependencies first, so that this layer is reused until go.mod or go.sum change.
